@@ -416,6 +416,12 @@
     "headline": "Pinterest広告にAI予算ツール「Shared Pools」機能を追加",
     "platform": "Pinterest Ads",
     "severity": "important"
+   },
+   {
+    "date": "2026-12-04",
+    "headline": "YouTube Insightsでリアルタイムのトレンド情報を取得",
+    "platform": "Google Ads",
+    "severity": "info"
    }
   ]
  },
@@ -689,6 +695,9 @@
   },
   "3584f780f699faad": {
    "date": "2026-10-22"
+  },
+  "36355f2f4ee82feb": {
+   "date": "2026-12-04"
   },
   "36ffcbf513219a80": {
    "date": "2026-08-27"
@@ -1049,6 +1058,9 @@
   },
   "84be04df75c67dd6": {
    "date": "2026-11-06"
+  },
+  "86819ab84c26a60b": {
+   "date": "2026-12-04"
   },
   "8720a7b93af89400": {
    "date": "2026-08-25"
