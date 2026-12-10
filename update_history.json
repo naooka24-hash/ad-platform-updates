@@ -434,6 +434,18 @@
     "headline": "ABEMAが広告配信AIエージェントとMeta向けAIブーストを提供開始",
     "platform": "ABEMA",
     "severity": "info"
+   },
+   {
+    "date": "2026-12-10",
+    "headline": "Microsoft AdvertisingのGEO機能、2026年の変更点を公開",
+    "platform": "Microsoft Advertising",
+    "severity": "important"
+   },
+   {
+    "date": "2026-12-10",
+    "headline": "LOGLYのAI広告運用エージェント「mureo」がChatGPT広告に対応",
+    "platform": "LOGLY",
+    "severity": "info"
    }
   ]
  },
@@ -494,6 +506,9 @@
   },
   "0a5d530009cffda7": {
    "date": "2026-09-01"
+  },
+  "0aaa19859f696406": {
+   "date": "2026-12-10"
   },
   "0b423d117d194b48": {
    "date": "2026-09-04"
@@ -599,6 +614,9 @@
   },
   "1de754109d0392ef": {
    "date": "2026-10-16"
+  },
+  "1e1627677658f317": {
+   "date": "2026-12-10"
   },
   "1e965f06f414df14": {
    "date": "2026-08-12"
@@ -738,6 +756,9 @@
   "39d76ccda939b015": {
    "date": "2026-11-19"
   },
+  "3a3610fecebdf0b9": {
+   "date": "2026-12-10"
+  },
   "3b5f2541711f768b": {
    "date": "2026-08-12"
   },
@@ -863,6 +884,9 @@
   },
   "4ffed750a4f133dc": {
    "date": "2026-10-23"
+  },
+  "5050708294c955e1": {
+   "date": "2026-12-10"
   },
   "51100ccfdeb5b8a0": {
    "date": "2026-10-13"
@@ -1448,6 +1472,9 @@
   },
   "c9da0edb92a57a25": {
    "date": "2026-09-21"
+  },
+  "ca76bbf4de80fe96": {
+   "date": "2026-12-10"
   },
   "caf29444353bc7f0": {
    "date": "2026-08-12"
