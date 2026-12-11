@@ -446,6 +446,30 @@
     "headline": "LOGLYのAI広告運用エージェント「mureo」がChatGPT広告に対応",
     "platform": "LOGLY",
     "severity": "info"
+   },
+   {
+    "date": "2026-12-11",
+    "headline": "Google広告のUCPチェックアウトが全プラットフォームへ拡大",
+    "platform": "Google Ads",
+    "severity": "info"
+   },
+   {
+    "date": "2026-12-11",
+    "headline": "YouTubeのDemand Gen Dropでショッピング広告が簡単に",
+    "platform": "Google Ads",
+    "severity": "important"
+   },
+   {
+    "date": "2026-12-11",
+    "headline": "MetaがOblivious HTTPを導入、プライバシー保護を強化",
+    "platform": "Meta",
+    "severity": "info"
+   },
+   {
+    "date": "2026-12-11",
+    "headline": "LinkedIn広告で購入意向シグナルを活用した新機能登場",
+    "platform": "LinkedIn Ads",
+    "severity": "important"
    }
   ]
  },
@@ -930,6 +954,9 @@
   "60c13da741d92c10": {
    "date": "2026-08-28"
   },
+  "610d2748d5acbd0f": {
+   "date": "2026-12-11"
+  },
   "61a3bf5c4b7c79ad": {
    "date": "2026-08-12"
   },
@@ -1251,6 +1278,9 @@
   "a2871bc5bb5e9e97": {
    "date": "2026-08-12"
   },
+  "a34abe420c54f7b7": {
+   "date": "2026-12-11"
+  },
   "a42f7048638fdf74": {
    "date": "2026-10-19"
   },
@@ -1379,6 +1409,9 @@
   },
   "bb0fcdcafb655132": {
    "date": "2026-08-12"
+  },
+  "bc19523a356f496a": {
+   "date": "2026-12-11"
   },
   "bcb3490ee6a6cd92": {
    "date": "2026-09-11"
@@ -1527,11 +1560,17 @@
   "d51057d2b140333b": {
    "date": "2026-11-05"
   },
+  "d5818d5310289edb": {
+   "date": "2026-12-11"
+  },
   "d64b87aac97f043d": {
    "date": "2026-10-20"
   },
   "d6659752884825ef": {
    "date": "2026-09-11"
+  },
+  "d6a885dc439cb8dc": {
+   "date": "2026-12-11"
   },
   "d757c4dc601daec3": {
    "date": "2026-11-04"
@@ -1550,6 +1589,9 @@
   },
   "d9d4c0a289c5526a": {
    "date": "2026-08-17"
+  },
+  "db11481fe8699bc8": {
+   "date": "2026-12-11"
   },
   "db6ef2cfe6999ef2": {
    "date": "2026-08-13"
@@ -1745,6 +1787,9 @@
   },
   "faa0a4fde0d0a91d": {
    "date": "2026-09-18"
+  },
+  "fb6473c7079ce915": {
+   "date": "2026-12-11"
   },
   "fbe7adc40df44ea5": {
    "date": "2026-10-06"
